@@ -1,0 +1,8 @@
+BALAP NUSANTARA - Jaringan Lokal (2-4 pemain)
+1. Pasang Node.js (versi LTS) dari nodejs.org di laptop.
+2. Ekstrak zip, buka terminal di folder ini, jalankan:  node server.js
+3. Sambungkan laptop dan HP ke Wi-Fi yang sama. Buka alamat yang muncul (mis. http://192.168.1.5:8080) di Chrome HP.
+4. Tekan "Jaringan Lokal". Satu orang "Buat room", yang lain masukkan kodenya lalu "Gabung". Host menekan "Mulai balapan".
+Jika HP tidak bisa membuka: izinkan Node.js di firewall (jaringan Private), dan pastikan Wi-Fi tidak memakai isolasi perangkat.
+Catatan: HP perlu internet saat memuat (Three.js diambil dari CDN). Progres di alamat ini terpisah dari versi artifact.
+Server hanya memeriksa hasil secara dasar (belum authoritative); tidak ada reconnect; hasil LAN tidak mengubah RR.
